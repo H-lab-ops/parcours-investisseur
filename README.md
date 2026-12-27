@@ -2,7 +2,7 @@
 
 Site qui réunit les anciens guides eRegulations de Rabat-Salé-Kénitra et de l'Oriental, complétés par les procédures des CRI, la création d'entreprise en ligne et un atelier de simplification.
 
-Site : https://h-lab-ops.github.io/parcours-investisseur/
+Site : https://sbikohms.github.io/parcours-investisseur/
 
 **Prototype non officiel.** Les tarifs, délais et adresses des archives sont anciens et n'ont pas été revérifiés.
 
